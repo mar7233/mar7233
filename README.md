@@ -16,6 +16,7 @@
 
 **Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=csharp&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
@@ -34,6 +35,9 @@
 ![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=flat)
 
 **Embedded and web**
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
@@ -42,6 +46,7 @@
 
 | Project | Description | Stack |
 |---|---|---|
+| [**BaruLab**](https://github.com/mar7233/BaruLab) | Secure lab showcase and service request system for Bartın University: role-based access, 2FA, CSRF protection, hash-chained audit log, OWASP ZAP tested | React · TypeScript · Express · PostgreSQL |
 | [**TECHNEXUS**](https://github.com/mar7233/technexus) | Teknofest road-safety AI: driver actions, passengers and vehicle info from in-car video (in development) | Python · YOLO11 · OpenCV · Docker |
 | [**MultiHub**](https://github.com/mar7233/MultiHub) | All-in-one mobile app: live exchange rates, news, weather and tasks behind Firebase auth | .NET MAUI · Firebase · REST APIs |
 | [**Samuraizer**](https://github.com/mar7233/Samuraizer) | Web app that summarizes PDF and Word documents | Python · NLTK · Tailwind |

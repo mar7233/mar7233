@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mariam 👋</h1>
+<h1 align="center">Hi, I'm Mariam </h1>
 <h3 align="center">Computer Engineering student · Software & AI</h3>
 
 <p align="center">
@@ -7,10 +7,10 @@
 
 ---
 
-### 🚀 Currently working on
+###  Currently working on
 
-- 🚗 [**TECHNEXUS**](https://github.com/mar7233/technexus) (Teknofest): a road-safety AI system that analyzes vehicle camera footage with a dual YOLO11 pipeline, detecting vehicles outside and driver behavior inside the cabin (phone use, yawning, smoking).
-- 🩺 **Graduation project**: a Flutter + Firebase Android app that alerts a patient's emergency contacts with their live location when an attack is detected by trained models.
+-  [**TECHNEXUS**](https://github.com/mar7233/technexus) (Teknofest): a road-safety AI system that analyzes vehicle camera footage with a dual YOLO11 pipeline, detecting vehicles outside and driver behavior inside the cabin (phone use, yawning, smoking).
+-  **Graduation project**: a Flutter + Firebase Android app that alerts a patient's emergency contacts with their live location when an attack is detected by trained models.
 
 ### 🛠️ Tech stack
 
@@ -42,7 +42,7 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
-### 📂 Featured projects
+###  Featured projects
 
 | Project | Description | Stack |
 |---|---|---|
@@ -56,6 +56,6 @@
 | [**Calculator**](https://github.com/mar7233/Calculator) | Standard and scientific calculator | .NET MAUI · NCalc |
 | [**Daily Helper**](https://github.com/mar7233/daily-helper) | BMI, loan and color tools in one app | .NET MAUI |
 
-### 🌍 Languages
+###  Languages
 
 Arabic · English · Turkish
